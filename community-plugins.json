@@ -86735,5 +86735,12 @@
     "author": "今日秋刀鱼特价",
     "description": "Seamlessly sync your vault with cloud storage. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sdegongzuo/wugan-sync"
+  },
+  {
+    "id": "leafread-sync",
+    "name": "LeafRead Sync",
+    "author": "AnswerWise",
+    "description": "Two-way sync LeafRead / Answer Reader highlights, notes, reading status, ratings, and tags.",
+    "repo": "answerwisedev/obsidian-leafread"
   }
 ]
